@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+
+@font-face {
+  font-family: 'Archicoco';
+  /* Ajustado para .otf e format('opentype') */
+  src: url('../assets/fonts/Archicoco.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Archicoco", ui-sans-serif, system-ui, sans-serif;
+
+  --color-cinza-delivery: #d9d9d9;
+  --color-amarelo-burguer: #ffbd2f;
+  --color-cinza-claro: #f6f7f8;
+
+
+  --spacing-header-home: 420px;
+
+
+  --background-image-home: url('../assets/img/capa-padrao.png');
+}
+
+body {
+  background-color: #d9d9d9;
+}
